@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /backup/
+Disallow: /admin/
+Disallow: /wp-admin/
 
 Sitemap: https://densanvuon.thanhdatled.com/sitemap.xml
